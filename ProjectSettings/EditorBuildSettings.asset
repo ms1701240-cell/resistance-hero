@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/rpgpp_lt_scene_1.0.unity
+    guid: d2809ab9b90eea7419d8d90d4c505d35
+  - enabled: 1
+    path: Assets/Level2.unity
+    guid: 832b48620d228264e99ef65ec13d435d
+  - enabled: 1
+    path: Assets/Level3.unity
+    guid: 80bae295c28b55e4fbb0240e8478dd04
+  - enabled: 1
+    path: Assets/Level4.unity
+    guid: 952d4a57a42e6cf40b4de6cf3cf28b29
+  - enabled: 1
+    path: Assets/LEVEL5.unity
+    guid: 05f15cd1685464640b3f883709246c73
+  - enabled: 1
+    path: Assets/LEVEL6.unity
+    guid: 3e0abf75efe2ff54690cfab2e7de11bb
+  - enabled: 1
+    path: Assets/LEVEL7.unity
+    guid: 6de5b6f9af9b4f340869d072f12032e7
+  m_configObjects:
+    com.unity.input.settings: {fileID: 11400000, guid: 9e7be553448fa2546aea5752021cbcf7, type: 2}
+  m_UseUCBPForAssetBundles: 0
